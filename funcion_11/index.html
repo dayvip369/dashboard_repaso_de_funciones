@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="./css/style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <title>Repaso de funciones_11</title>
+</head>
+
+<body class="bg-black min-h-screen flex items-center justify-center p-4">
+  <div class="bg-white w-full max-w-lg rounded-2xl shadow-lg p-6 sm:p-8">
+
+    <h1 class="text-2xl sm:text-3xl font-bold text-center text-emerald-900 mb-8">
+      Repaso de funciones 11
+    </h1>
+
+    <div class="mb-6">
+      <label for="binario" class="block text-emerald-900 font-bold mb-2 text-sm sm:text-base">Escribir un número binario :</label>
+      <input id="binario" placeholder="p. ej. 101010" class="w-full border-2 border-emerald-900 rounded-lg p-3 text-emerald-900 outline-none focus:ring-2 focus:ring-emerald-700"/> 
+    </div>
+
+
+    <button id="btn1" class="w-full bg-emerald-900 hover:bg-emerald-800 transition text-white font-bold text-lg rounded-lg py-3"> Convertir números Binarios --> Decimales</button>
+    <br>
+
+    <div class="mt-6 border-2 border-yellow-600 rounded-2xl p-4 min-h-[120px] overflow-y-auto">
+      <p id="resultado1" class="text-yellow-600 text-base sm:text-lg break-words"></p>
+    </div>
+    <br>
+
+    <div class="mb-6">
+      <label for="decimal" class="block text-emerald-900 font-bold mb-2 text-sm sm:text-base"> Escribir un número decimal : </label>
+      <input id="decimal" placeholder="p. ej. 28" class="w-full border-2 border-emerald-900 rounded-lg p-3 text-emerald-900 outline-none focus:ring-2 focus:ring-emerald-700"/>
+    </div>
+
+    <button id="btn2" class="w-full bg-emerald-900 hover:bg-emerald-800 transition text-white font-bold text-lg rounded-lg py-3"> Convertir números Decimales --> Binarios </button>
+
+    <div class="mt-6 border-2 border-yellow-600 rounded-2xl p-4 min-h-[120px] overflow-y-auto">
+      <p id="resultado2" class="text-yellow-600 text-base sm:text-lg break-words"></p>
+    </div>
+    <p class="text-sm justify-center">*Como convertir binarios a decimales y visceversa, click <span class="text-blue-600"><a href="https://www.luisllamas.es/en/how-to-convert-decimal-binary/">aqui</a></span></p>
+
+  </div>
+
+  <script src="./js/app.js"></script>
+
+</body>
+</html>
